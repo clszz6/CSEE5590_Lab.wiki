@@ -3,6 +3,7 @@
 ## Requesting transactions:
 
 `print('Enter your type of transaction (deposit or withdrawal) followed by the amount of money: ')`
+
 `amount = 0`
 
 ## Allowing to input as any transactions as needed until stopped (until no transaction is entered):
@@ -12,6 +13,7 @@
 
 ## Stating when the input will terminate:
   `  if transaction == "":`
+
         `break`
 
 ## Stating how long the input will continue:
@@ -22,10 +24,12 @@
 
 ## Indicating that deposits will be added to the amount:
         `if transaction[0] == "Deposit":`
+
             `amount = amount + int(transaction[1])`
 
 ## Indicating that withdrawals will be substracted from the amount:
   `      elif transaction[0] == "Withdrawal":`
+
             `amount = amount - int(transaction[1])`
 
 ## Priting the final balance:
