@@ -1,31 +1,32 @@
-# This is the code with description for question 1:
+# This is the code with description for question 1
 
 ## Requesting transactions:
 
-print('Enter your type of transaction (deposit or withdrawal) followed by the amount of money: ')
-amount = 0
+`print('Enter your type of transaction (deposit or withdrawal) followed by the amount of money: ')`
+`amount = 0`
 
-#Allowing to input as any transactions as needed until stopped (until no transaction is entered):
-while True:
-    transaction = input()
+## Allowing to input as any transactions as needed until stopped (until no transaction is entered):
 
-    #Stating when the input will terminate:
-    if transaction == "":
-        break
+`while True:`
+    `transaction = input()`
 
-    #Stating how long the input will continue:
-    else:
+## Stating when the input will terminate:
+  `  if transaction == "":`
+        `break`
 
-        #Spliting the type of transaction and the amount (0 for type of transaction, 1 for amount):
-        transaction = transaction.split(" ")
+## Stating how long the input will continue:
+   ` else:`
 
-        #Indicating that deposits will be added to the amount:
-        if transaction[0] == "Deposit":
-            amount = amount + int(transaction[1])
+##  Spliting the type of transaction and the amount (0 for type of transaction, 1 for amount):
+`        transaction = transaction.split(" ")`
 
-        # Indicating that withdrawals will be substracted from the amount:
-        elif transaction[0] == "Withdrawal":
-            amount = amount - int(transaction[1])
+## Indicating that deposits will be added to the amount:
+        `if transaction[0] == "Deposit":`
+            `amount = amount + int(transaction[1])`
 
-#Priting the final balance:
-print('Your remaining account balance after the transactions as above is: ' + str(amount))
+## Indicating that withdrawals will be substracted from the amount:
+  `      elif transaction[0] == "Withdrawal":`
+            `amount = amount - int(transaction[1])`
+
+## Priting the final balance:
+`print('Your remaining account balance after the transactions as above is: ' + str(amount))`
