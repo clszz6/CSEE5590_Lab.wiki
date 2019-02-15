@@ -8,10 +8,12 @@
 
 ## Importing the dict subclass defaultdict to allow multiple values per key:
 `from collections import defaultdict`
+
 `default = defaultdict(list)`
 
 ## Appending values to keys:
 `for key,value in my_list:`
+
       `default[key].append(value)`
 
 ## Creating the dictionary:
