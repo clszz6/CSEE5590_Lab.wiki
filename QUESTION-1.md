@@ -1,6 +1,6 @@
-This is the code with description for question 1:
+# This is the code with description for question 1:
 
-Requesting transactions:
+## Requesting transactions:
 
 print('Enter your type of transaction (deposit or withdrawal) followed by the amount of money: ')
 amount = 0
