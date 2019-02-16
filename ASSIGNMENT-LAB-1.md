@@ -7,6 +7,8 @@ Gustavo Vilchez(23)
 This Lab was split up by Gustavo taking ownership of questions 1 - 4 of the lab while Christian took ownership of questions 5 and 6. 
 
 # Question1 
+![](https://github.com/clszz6/CSEE5590_Lab/blob/master/Q1_CODE.jpg)
+![](https://github.com/clszz6/CSEE5590_Lab/blob/master/Q2_CODE.jpg)
 
 ## Requesting transactions:
 
@@ -45,6 +47,9 @@ This Lab was split up by Gustavo taking ownership of questions 1 - 4 of the lab 
 
 ## Question 2 
 
+![](https://github.com/clszz6/CSEE5590_Lab/blob/master/Q2_CODE.jpg)
+![](https://github.com/clszz6/CSEE5590_Lab/blob/master/Q2_OUTPUT.jpg)
+
 # This is question 2 code with description:
 
 ## Defining the list of tuples: 
@@ -70,6 +75,9 @@ This Lab was split up by Gustavo taking ownership of questions 1 - 4 of the lab 
 `print(dic)`
 
 # Question 3
+
+![](https://github.com/clszz6/CSEE5590_Lab/blob/master/Q3_CODE.jpg)
+![](https://github.com/clszz6/CSEE5590_Lab/blob/master/Q3_OUTPUT.jpg)
 
 ## Defining the students taking Python:
 `python_list = ['Sam', 'Tom', 'Ivan', 'Jill']`
@@ -105,6 +113,9 @@ This Lab was split up by Gustavo taking ownership of questions 1 - 4 of the lab 
 `print('\nThe students that taking either Python or Web application (but not both) are: ', not_both)`
 
 #Question 4 
+
+![](https://github.com/clszz6/CSEE5590_Lab/blob/master/Q4_CODE.jpg)
+![](https://github.com/clszz6/CSEE5590_Lab/blob/master/Q4_OUTPUT.jpg)
 
 ## Requesting to input the string:
 `string = input('Please, type the string that you want to search in for the longest unique string: ') `
@@ -193,3 +204,15 @@ def longest_substr(string):
     `return length_all`
 ## Printing final result:
 `print ("\nFrom the string provided, the longest non-repeating substring and its length are: " + str(longest_substr(string)) + ', ' +  str(longest_str(string))) #priting the final result`
+
+
+# Question 5
+
+![](https://github.com/clszz6/CSEE5590_Lab/blob/master/question5/q5-1.png)
+![](https://github.com/clszz6/CSEE5590_Lab/blob/master/question5/q5-2.png)
+
+# Question 6
+
+![](https://github.com/clszz6/CSEE5590_Lab/blob/master/question6/q6code.png)
+![](https://github.com/clszz6/CSEE5590_Lab/blob/master/question6/q6output.png)
+
