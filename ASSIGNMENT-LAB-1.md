@@ -211,8 +211,14 @@ def longest_substr(string):
 ![](https://github.com/clszz6/CSEE5590_Lab/blob/master/question5/q5-1.png)
 ![](https://github.com/clszz6/CSEE5590_Lab/blob/master/question5/q5-2.png)
 
+## Description
+For this problem a user will be able to enter in flight passenger information and pick a flight that they want to book. The program will display flight information, the user will book their flights, and then the final flight information will be displayed at the end showing the pilot, pilots license, passengers, confirmation number, airline, gate, and destination. Person was a base class, Flight was a base class, License was a base class Employee inherited from Person, Pilot Inherited from Person, and Passenger inherited from Person. The booking system simply prints out information, loops though for the user to pick the flights, and prints out the final information. 
+
 # Question 6
 
 ![](https://github.com/clszz6/CSEE5590_Lab/blob/master/question6/q6code.png)
 ![](https://github.com/clszz6/CSEE5590_Lab/blob/master/question6/q6output.png)
+
+## Description 
+For this problem we used requests and beautiful soup. First was requesting the wikipedia page and parsing through it to find the table. We kept parsing through to get to the rows and then we extracted the state and the capital. From there we created a txt file and wrote the state and capitals to it. 
 
