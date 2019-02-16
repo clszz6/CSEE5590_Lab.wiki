@@ -212,7 +212,7 @@ def longest_substr(string):
 ![](https://github.com/clszz6/CSEE5590_Lab/blob/master/question5/q5-2.png)
 
 ## Description
-For this problem a user will be able to enter in flight passenger information and pick a flight that they want to book. The program will display flight information, the user will book their flights, and then the final flight information will be displayed at the end showing the pilot, pilots license, passengers, confirmation number, airline, gate, and destination. Person was a base class, Flight was a base class, License was a base class Employee inherited from Person, Pilot Inherited from Person, and Passenger inherited from Person. The booking system simply prints out information, loops though for the user to pick the flights, and prints out the final information. 
+For the flight booking system a user will be able to enter in flight passenger information and pick a flight that they want to book. The program will display flight information, the user will book their flights, and then the final flight information will be displayed at the end showing the pilot, pilots license, passengers, confirmation number, airline, gate, and destination. Person was a base class, Flight was a base class, License was a base class Employee inherited from Person, Pilot Inherited from Person, and Passenger inherited from Person.
 
 # Question 6
 
